@@ -1,0 +1,21 @@
+[2026-05-17 18:42:19] [INFO] Servicio registrado: SRV-01
+[2026-05-17 18:42:19] [INFO] Servicio registrado: SRV-02
+[2026-05-17 18:42:19] [INFO] Servicio registrado: SRV-03
+[2026-05-17 18:42:19] [INFO] Cliente registrado: CLI-001
+[2026-05-17 18:42:19] [INFO] Intento de registro de cliente: CLI-001
+[2026-05-17 18:42:19] [INFO] Cliente registrado: CLI-003
+[2026-05-17 18:42:19] [INFO] Intento de registro de cliente: CLI-003
+[2026-05-17 18:42:19] [INFO] Reserva creada en estado pendiente: RES-001
+[2026-05-17 18:42:19] [INFO] Reserva RES-001 confirmada. Total: $152617.50
+[2026-05-17 18:42:19] [INFO] Reserva RES-001 procesada | Cliente: Ana María López | Servicio: Sala Innovación | Total: $152617.50
+[2026-05-17 18:42:19] [INFO] Reserva creada en estado pendiente: RES-002
+[2026-05-17 18:42:19] [ERROR] Confirmación fallida: RES-002 | Tipo: ReservaInvalidaError | Detalle: No fue posible confirmar la reserva RES-002.
+[2026-05-17 18:42:19] [INFO] Reserva creada en estado pendiente: RES-003
+[2026-05-17 18:42:19] [INFO] Reserva RES-003 confirmada. Total: $380800.00
+[2026-05-17 18:42:19] [INFO] Reserva creada en estado pendiente: RES-004
+[2026-05-17 18:42:19] [ERROR] Confirmación fallida: RES-004 | Tipo: ReservaInvalidaError | Detalle: No fue posible confirmar la reserva RES-004.
+[2026-05-17 18:42:19] [INFO] Reserva creada en estado pendiente: RES-005
+[2026-05-17 18:42:19] [INFO] Reserva RES-005 confirmada. Total: $347004.00
+[2026-05-17 18:42:19] [INFO] Reserva RES-005 cancelada.
+[2026-05-17 18:42:19] [ERROR] Procesamiento fallido: RES-005 | Tipo: OperacionNoPermitidaError | Detalle: Solo se pueden procesar reservas en estado confirmado.
+[2026-05-17 18:42:19] [ERROR] Error al crear reserva RES-006 | Tipo: ServicioNoDisponibleError | Detalle: El servicio 'Consultoría Cloud' (SRV-03) no está disponible.
